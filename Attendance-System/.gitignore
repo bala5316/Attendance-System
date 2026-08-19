@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.sqlite3
+*.db
+
+# Virtual Environment
+venv/
+.env
+
+# Logs
+*.log
+
+# VS Code
+.vscode/
+
+# Node Modules
+frontend/node_modules/
+node_modules/
+
+# Build Files
+frontend/dist/
+dist/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Cache
+.cache/
+.pytest_cache/
+
+# Coverage
+.coverage
+htmlcov/
+
+# Temporary Files
+*.tmp
+*.temp
